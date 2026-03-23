@@ -1,0 +1,18 @@
+<Dialog xmlns="sap.m" title="Create Location Record">
+    <content>
+        <VBox class="sapUiSmallMargin">
+            <Input id="locID" placeholder="Location ID" />
+            <Input id="locDesc" placeholder="Location Description" />
+            <Input id="resource" placeholder="Mining Resource Allocated" />
+            <Input id="totalCost" placeholder="Total Cost" />
+            <Input id="drills" type="Number" placeholder="Number of Drills Performed" />
+            <Input id="mineral" placeholder="Type of Mineral" />
+            <Input id="report" placeholder="Report of Possible Mineral" />
+        </VBox>
+    </content>
+
+    <buttons>
+        <Button text="Create" press=".onSaveCreate"/>
+        <Button text="Cancel" press=".onCancelCreate"/>
+    </buttons>
+</Dialog>

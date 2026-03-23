@@ -5,6 +5,7 @@
         <headerContent>
             <Button icon="sap-icon://action" tooltip="Share" press="onDetailView"></Button>
             <Button icon="sap-icon://sort" press="onSort"></Button>
+            <Button text="Create" icon="sap-icon://add" press=".onCreate"></Button>
         </headerContent>
         <subHeader>
             <OverflowToolbar>

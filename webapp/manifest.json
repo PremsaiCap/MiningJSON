@@ -47,6 +47,11 @@
   },
   "sap.ui5": {
     "flexEnabled": false,
+    
+    "resourceRoots": {
+      "app.miningproject": "./"
+    },
+
     "dependencies": {
       "minUI5Version": "1.134.1",
       "libs": {
